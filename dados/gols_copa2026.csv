@@ -1,0 +1,145 @@
+selecao;jogo;gols_marcados;gols_sofridos
+Mexico;Mexico x Coreia do Sul;1;0
+Coreia do Sul;Mexico x Coreia do Sul;0;1
+Republica Tcheca;Republica Tcheca x Africa do Sul;1;1
+Africa do Sul;Republica Tcheca x Africa do Sul;1;1
+Mexico;Mexico x Africa do Sul;2;0
+Africa do Sul;Mexico x Africa do Sul;0;2
+Coreia do Sul;Coreia do Sul x Republica Tcheca;2;1
+Republica Tcheca;Coreia do Sul x Republica Tcheca;1;2
+Republica Tcheca;Republica Tcheca x Mexico;0;3
+Mexico;Republica Tcheca x Mexico;3;0
+Africa do Sul;Africa do Sul x Coreia do Sul;1;0
+Coreia do Sul;Africa do Sul x Coreia do Sul;0;1
+Canada;Canada x Bosnia;1;1
+Bosnia;Canada x Bosnia;1;1
+Catar;Catar x Suica;1;1
+Suica;Catar x Suica;1;1
+Suica;Suica x Bosnia;4;1
+Bosnia;Suica x Bosnia;1;4
+Canada;Canada x Catar;6;0
+Catar;Canada x Catar;0;6
+Suica;Suica x Canada;2;1
+Canada;Suica x Canada;1;2
+Bosnia;Bosnia x Catar;3;1
+Catar;Bosnia x Catar;1;3
+Brasil;Brasil x Marrocos;1;1
+Marrocos;Brasil x Marrocos;1;1
+Haiti;Haiti x Escocia;0;1
+Escocia;Haiti x Escocia;1;0
+Escocia;Escocia x Marrocos;0;1
+Marrocos;Escocia x Marrocos;1;0
+Brasil;Brasil x Haiti;3;0
+Haiti;Brasil x Haiti;0;3
+Escocia;Escocia x Brasil;0;3
+Brasil;Escocia x Brasil;3;0
+Marrocos;Marrocos x Haiti;4;2
+Haiti;Marrocos x Haiti;2;4
+Estados Unidos;Estados Unidos x Paraguai;4;1
+Paraguai;Estados Unidos x Paraguai;1;4
+Australia;Australia x Turquia;2;0
+Turquia;Australia x Turquia;0;2
+Estados Unidos;Estados Unidos x Australia;2;0
+Australia;Estados Unidos x Australia;0;2
+Turquia;Turquia x Paraguai;0;1
+Paraguai;Turquia x Paraguai;1;0
+Turquia;Turquia x Estados Unidos;3;2
+Estados Unidos;Turquia x Estados Unidos;2;3
+Paraguai;Paraguai x Australia;0;0
+Australia;Paraguai x Australia;0;0
+Alemanha;Alemanha x Curacao;7;1
+Curacao;Alemanha x Curacao;1;7
+Costa do Marfim;Costa do Marfim x Equador;1;0
+Equador;Costa do Marfim x Equador;0;1
+Alemanha;Alemanha x Costa do Marfim;2;1
+Costa do Marfim;Alemanha x Costa do Marfim;1;2
+Equador;Equador x Curacao;0;0
+Curacao;Equador x Curacao;0;0
+Equador;Equador x Alemanha;2;1
+Alemanha;Equador x Alemanha;1;2
+Curacao;Curacao x Costa do Marfim;0;2
+Costa do Marfim;Curacao x Costa do Marfim;2;0
+Holanda;Holanda x Japao;2;2
+Japao;Holanda x Japao;2;2
+Suecia;Suecia x Tunisia;5;1
+Tunisia;Suecia x Tunisia;1;5
+Holanda;Holanda x Suecia;5;1
+Suecia;Holanda x Suecia;1;5
+Tunisia;Tunisia x Japao;0;4
+Japao;Tunisia x Japao;4;0
+Japao;Japao x Suecia;1;1
+Suecia;Japao x Suecia;1;1
+Tunisia;Tunisia x Holanda;1;3
+Holanda;Tunisia x Holanda;3;1
+Belgica;Belgica x Egito;1;1
+Egito;Belgica x Egito;1;1
+Ira;Ira x Nova Zelandia;2;2
+Nova Zelandia;Ira x Nova Zelandia;2;2
+Belgica;Belgica x Ira;0;0
+Ira;Belgica x Ira;0;0
+Nova Zelandia;Nova Zelandia x Egito;1;3
+Egito;Nova Zelandia x Egito;3;1
+Egito;Egito x Ira;1;1
+Ira;Egito x Ira;1;1
+Nova Zelandia;Nova Zelandia x Belgica;1;5
+Belgica;Nova Zelandia x Belgica;5;1
+Espanha;Espanha x Arabia Saudita;4;0
+Arabia Saudita;Espanha x Arabia Saudita;0;4
+Arabia Saudita;Arabia Saudita x Uruguai;1;1
+Uruguai;Arabia Saudita x Uruguai;1;1
+Espanha;Espanha x Cabo Verde;0;0
+Cabo Verde;Espanha x Cabo Verde;0;0
+Uruguai;Uruguai x Cabo Verde;2;2
+Cabo Verde;Uruguai x Cabo Verde;2;2
+Cabo Verde;Cabo Verde x Arabia Saudita;0;0
+Arabia Saudita;Cabo Verde x Arabia Saudita;0;0
+Uruguai;Uruguai x Espanha;0;1
+Espanha;Uruguai x Espanha;1;0
+Franca;Franca x Iraque;3;0
+Iraque;Franca x Iraque;0;3
+Noruega;Noruega x Senegal;3;2
+Senegal;Noruega x Senegal;2;3
+Franca;Franca x Senegal;3;1
+Senegal;Franca x Senegal;1;3
+Iraque;Iraque x Noruega;1;4
+Noruega;Iraque x Noruega;4;1
+Noruega;Noruega x Franca;1;4
+Franca;Noruega x Franca;4;1
+Senegal;Senegal x Iraque;5;0
+Iraque;Senegal x Iraque;0;5
+Argentina;Argentina x Austria;2;0
+Austria;Argentina x Austria;0;2
+Jordania;Jordania x Argelia;1;2
+Argelia;Jordania x Argelia;2;1
+Argentina;Argentina x Argelia;3;0
+Argelia;Argentina x Argelia;0;3
+Austria;Austria x Jordania;3;1
+Jordania;Austria x Jordania;1;3
+Jordania;Jordania x Argentina;1;3
+Argentina;Jordania x Argentina;3;1
+Argelia;Argelia x Austria;3;3
+Austria;Argelia x Austria;3;3
+Portugal;Portugal x RD Congo;1;1
+RD Congo;Portugal x RD Congo;1;1
+Colombia;Colombia x RD Congo;1;0
+RD Congo;Colombia x RD Congo;0;1
+Portugal;Portugal x Uzbequistao;5;0
+Uzbequistao;Portugal x Uzbequistao;0;5
+RD Congo;RD Congo x Uzbequistao;3;1
+Uzbequistao;RD Congo x Uzbequistao;1;3
+Colombia;Colombia x Portugal;0;0
+Portugal;Colombia x Portugal;0;0
+Uzbequistao;Uzbequistao x Colombia;1;3
+Colombia;Uzbequistao x Colombia;3;1
+Inglaterra;Inglaterra x Gana;0;0
+Gana;Inglaterra x Gana;0;0
+Panama;Panama x Croacia;0;1
+Croacia;Panama x Croacia;1;0
+Inglaterra;Inglaterra x Croacia;4;2
+Croacia;Inglaterra x Croacia;2;4
+Gana;Gana x Panama;1;0
+Panama;Gana x Panama;0;1
+Panama;Panama x Inglaterra;0;2
+Inglaterra;Panama x Inglaterra;2;0
+Croacia;Croacia x Gana;2;1
+Gana;Croacia x Gana;1;2

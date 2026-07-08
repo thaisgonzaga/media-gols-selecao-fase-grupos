@@ -1,0 +1,49 @@
+selecao;media_gols
+Alemanha        ;3,33
+Franca          ;3,33
+Holanda         ;3,33
+Argentina       ;2,67
+Canada          ;2,67
+Estados Unidos  ;2,67
+Noruega         ;2,67
+Senegal         ;2,67
+Brasil          ;2,33
+Japao           ;2,33
+Suecia          ;2,33
+Suica           ;2,33
+Austria         ;2,00
+Belgica         ;2,00
+Inglaterra      ;2,00
+Marrocos        ;2,00
+Mexico          ;2,00
+Portugal        ;2,00
+Argelia         ;1,67
+Bosnia          ;1,67
+Croacia         ;1,67
+Egito           ;1,67
+Espanha         ;1,67
+Colombia        ;1,33
+Costa do Marfim ;1,33
+Nova Zelandia   ;1,33
+RD Congo        ;1,33
+Ira             ;1,00
+Jordania        ;1,00
+Turquia         ;1,00
+Uruguai         ;1,00
+Africa do Sul   ;0,67
+Australia       ;0,67
+Cabo Verde      ;0,67
+Catar           ;0,67
+Coreia do Sul   ;0,67
+Equador         ;0,67
+Gana            ;0,67
+Haiti           ;0,67
+Paraguai        ;0,67
+Republica Tcheca;0,67
+Tunisia         ;0,67
+Uzbequistao     ;0,67
+Arabia Saudita  ;0,33
+Curacao         ;0,33
+Escocia         ;0,33
+Iraque          ;0,33
+Panama          ;0,00
